@@ -1,0 +1,32 @@
+name = "echo-a2a-protocol"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ENVIRONMENT = "production"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "echo-a2a-protocol"
+database_id = "5ad0d16b-ba42-451a-ae43-5ae0e6814f00"
+
+[[kv_namespaces]]
+binding = "AGENT_REGISTRY"
+id = "4e059eb1d489493bae4e9fb6afceecfc"
+
+[[services]]
+binding = "SHARED_BRAIN"
+service = "echo-shared-brain"
+
+[[services]]
+binding = "ENGINE_CLOUD"
+service = "echo-engine-cloud"
+
+[[services]]
+binding = "ECHO_CHAT"
+service = "echo-chat"
+
+[[services]]
+binding = "ENGINE_RUNTIME"
+service = "echo-engine-runtime"
